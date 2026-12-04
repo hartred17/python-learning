@@ -18,9 +18,6 @@ class AlienInvasion:
         pygame.display.set_caption("AlienInvasion")
         self.ship = Ship(self)
 
-        # Задание цвета фона.
-        self.bg_color = (230, 230, 230)
-
     def run_game(self):
         """Запускает основной цикл игры."""
         while True:

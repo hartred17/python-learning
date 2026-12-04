@@ -1,10 +1,10 @@
 import pygame
 import sys
 from settings import Settings
-
+from ship import Ship
 
 class BlueSky:
-    """Класс для управления русурсами и поведением игры."""
+    """Класс для управления ресурсами и поведением игры."""
 
     def __init__(self):
         """Инициализирует игру и создает игровые ресурсы."""
@@ -15,6 +15,7 @@ class BlueSky:
             (self.settings.screen_width, self.settings.screen_height)
         )
         pygame.display.set_caption("Blue Sky")
+        self.ship = Ship(self)
 
     def run_game(self):
         """Запускает основной цикл игры."""
@@ -26,6 +27,7 @@ class BlueSky:
 
             # Перерисовывает экран во время каждого прохода.
             self.screen.fill(self.settings.bg_color)
+            self.ship.blitme()
 
             # Сделать последний отрисованный экран видимым.
             pygame.display.flip()
