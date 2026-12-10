@@ -6,7 +6,6 @@ from ship import Ship
 
 class AlienInvasion:
     """Класс для управления русурсами и поведением игры."""
-
     def __init__(self):
         """Инициализирует игру и создает игровые ресурсы."""
         pygame.init()
