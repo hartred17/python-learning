@@ -1,7 +1,9 @@
-import pygame
 import sys
+
+import pygame
 from settings import Settings
 from ship import Ship
+
 
 class BlueSky:
     """Класс для управления ресурсами и поведением игры."""
@@ -32,6 +34,7 @@ class BlueSky:
             # Сделать последний отрисованный экран видимым.
             pygame.display.flip()
             self.clock.tick(60)
+
 
 # Создает экземпляр игры и запускает игру.
 if __name__ == "__main__":

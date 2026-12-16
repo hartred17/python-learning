@@ -1,5 +1,6 @@
 import pygame
 
+
 class Rocket:
     """Класс для управления кораблем."""
 
@@ -40,9 +41,8 @@ class Rocket:
         if self.moving_down and self.rect.bottom < self.screen_rect.bottom:
             self.y += self.settings.rocket_speed
         # Обновление атрибута rect на основании self.x и y.
-        self.rect.x = self.x
-        self.rect.y = self.y
-
+        self.rect.x = self.x  # pyright: ignore[reportAttributeAccessIssue]
+        self.rect.y = self.y  # pyright: ignore[reportAttributeAccessIssue]
 
     def blitme(self):
         """Рисует корабль в текущей позиции."""

@@ -1,7 +1,8 @@
 import sys
+
 import pygame
-from settings import Settings
 from rocket import Rocket
+from settings import Settings
 
 
 class AlienInvasion:
@@ -45,7 +46,7 @@ class AlienInvasion:
         elif event.key == pygame.K_UP:
             self.rocket.moving_up = True
         elif event.key == pygame.K_DOWN:
-            self.rocket.moving_down= True
+            self.rocket.moving_down = True
         elif event.key == pygame.K_q:
             sys.exit()
 
@@ -58,7 +59,7 @@ class AlienInvasion:
         elif event.key == pygame.K_UP:
             self.rocket.moving_up = False
         elif event.key == pygame.K_DOWN:
-            self.rocket.moving_down= False
+            self.rocket.moving_down = False
 
     def _update_screen(self):
         """Обновляет изображение на экране и отображает новый экран."""
