@@ -34,7 +34,7 @@ class Ship:
             self.x -= self.settings.ship_speed
 
         # Обновление атрибута rect на основании self.x.
-        self.rect.x = self.x
+        self.rect.x = self.x  # pyright: ignore[reportAttributeAccessIssue]
 
     def blitme(self):
         """Рисует корабль в текущей позиции."""
